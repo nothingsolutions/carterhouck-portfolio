@@ -125,8 +125,7 @@ window.SITE_DATA_FALLBACK = {
           { src: "images/chateau-marmont/matchbook-proofs.png", alt: "Chateau Marmont matchbook print proofs", href: "" },
           { src: "images/chateau-marmont/matchbook-edit.png", alt: "Chateau Marmont matchbook design edit", href: "" },
           { src: "images/chateau-marmont/gallery-wall-archive.jpg", alt: "Chateau Marmont Gallery Wall Archive Project", href: "" },
-          { src: "images/chateau-marmont/gallery-wall-1.jpg", alt: "Chateau Marmont Gallery Wall 1", href: "" },
-          { src: "images/chateau-marmont/gallery-wall-2.jpg", alt: "Chateau Marmont Gallery Wall 2", href: "" }
+          { src: "images/chateau-marmont/gallery-wall-1.jpg", alt: "Chateau Marmont Gallery Wall 1", href: "" }
         ]
       },
       {
